@@ -149,6 +149,59 @@
         }
       ],
       "certificateDigest": "4aeeefe4447a5d3f3fde81bbbf8d243e957001b73056b1f600bd7ccd76e6ed8a"
+    },
+    "yollo-seven-day-retention-account-data-scope": {
+      "schemaVersion": 1,
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "domain": "yolloai.fun",
+      "slug": "yollo-seven-day-retention-account-data-scope",
+      "order": 5,
+      "releaseAt": "2026-11-07T03:39:32.864Z",
+      "activationAt": "2026-11-12T16:03:51.899Z",
+      "reviewedAt": "2026-11-12T15:51:51.899Z",
+      "factsCheckedAt": "2026-11-12T08:03:43.5136271Z",
+      "reviewedBy": "Codex editorial review",
+      "contentSha256": "715c0e82c246d3e88eaf2ce9f5afa986c19d7ff4576744052434ecb91b4b51a6",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "The guide answers which policy and data category the seven-day statement covers. Its attributed description matches both official sources and it makes no claim to have tested retention."
+      },
+      "observations": [],
+      "officialSources": [
+        {
+          "url": "https://app.yollo.ai/privacy-policy.html",
+          "status": "content-retrieved",
+          "checkedAt": "2026-11-12T08:03:43.5136271Z",
+          "claim": "Seven-day deletion refers to uploaded user content for AI features. Account information follows the active-account and legal-obligation retention wording.",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261112-yollo-retention-review.json",
+              "sha256": "ba4922fb1b5059883827ae296e4e2f9790b74cc255e044a7e5e40360e11d3202"
+            }
+          ]
+        },
+        {
+          "url": "https://www.yollo.ai/privacy",
+          "status": "content-retrieved",
+          "checkedAt": "2026-11-12T08:03:43.5136271Z",
+          "claim": "Website privacy policy describes account-active or service-need retention, and requests via settings or contact. It does not state the app upload deadline as an account-wide deadline.",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261112-yollo-retention-review.json",
+              "sha256": "ba4922fb1b5059883827ae296e4e2f9790b74cc255e044a7e5e40360e11d3202"
+            }
+          ]
+        }
+      ],
+      "certificateDigest": "c9422a4847d1d9787837c79aa605261b8ac9fb3e27a8836d69eea063ab1e97e8"
     }
   }
 }

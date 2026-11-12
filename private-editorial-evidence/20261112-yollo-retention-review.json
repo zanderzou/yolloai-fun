@@ -1,0 +1,31 @@
+{
+  "domain": "yolloai.fun",
+  "slug": "yollo-seven-day-retention-account-data-scope",
+  "checkedAt": "2026-11-12T08:03:43.5136271Z",
+  "sourceCommit": "e8bca5cf2f3bd00e24d4eb4d8d57aaab08abb4d0",
+  "contentSha256": "a14b5c5d76eb867f4ed648e3ff68ea09ff4549ad553891c21c9be8f2c80504ea",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "sources": [
+    {
+      "url": "https://app.yollo.ai/privacy-policy.html",
+      "section": "5. Data Retention and Security",
+      "finding": "Seven-day deletion refers to uploaded user content for AI features. Account information follows the active-account and legal-obligation retention wording."
+    },
+    {
+      "url": "https://www.yollo.ai/privacy",
+      "section": "4. Data Retention and Deletion",
+      "finding": "Website privacy policy describes account-active or service-need retention, and requests via settings or contact. It does not state the app upload deadline as an account-wide deadline."
+    }
+  ],
+  "scope": "Official public source documents opened and relevant sections read. No account, upload, deletion or support interaction performed.",
+  "status": "Key claims supported. Awaiting current canonical deployment verification before repository edits and approval.",
+  "finalContentSha256": "715c0e82c246d3e88eaf2ce9f5afa986c19d7ff4576744052434ecb91b4b51a6",
+  "reviewedAt": "2026-11-12T15:51:51.899Z",
+  "editorialNote": "The guide answers which policy and data category the seven-day statement covers. Its attributed description matches both official sources and it makes no claim to have tested retention.",
+  "priorProduction": {
+    "deploymentId": "6c65e6b9-b9b4-4694-82c1-c05643aa4828",
+    "sourceCommit": "e8bca5cf2f3bd00e24d4eb4d8d57aaab08abb4d0",
+    "phase": 4
+  },
+  "intendedActivationAt": "2026-11-12T16:03:51.899Z"
+}

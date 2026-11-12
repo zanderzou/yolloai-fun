@@ -121,8 +121,8 @@
       "language": "en",
       "approved": true,
       "status": "editorially-reviewed",
-      "sourcesCheckedAt": "2026-10-19",
-      "reviewedSha256": "a14b5c5d76eb867f4ed648e3ff68ea09ff4549ad553891c21c9be8f2c80504ea",
+      "sourcesCheckedAt": "2026-11-12",
+      "reviewedSha256": "715c0e82c246d3e88eaf2ce9f5afa986c19d7ff4576744052434ecb91b4b51a6",
       "wordCount": 417,
       "editorialIntent": "A three-category retention map and a precise clarification method without asserting backend deletion or an account-recovery archive.",
       "sources": [

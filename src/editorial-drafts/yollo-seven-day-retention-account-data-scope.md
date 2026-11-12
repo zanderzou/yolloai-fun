@@ -1,8 +1,8 @@
 ---
 title: "Does Yollo Delete Data in Seven Days? Check the Data Category"
 description: "Distinguish Yollo’s app-policy statement about uploaded AI-feature content from account information and the website’s broader retention wording."
-publishDate: "2026-11-07"
-updatedDate: "2026-10-19"
+publishDate: "2026-11-12"
+updatedDate: "2026-11-12"
 category: "Practical guide"
 readTime: "3 min read"
 accent: "violet"
