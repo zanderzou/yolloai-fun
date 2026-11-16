@@ -137,6 +137,81 @@
       ],
       "notBefore": "2026-11-10T04:37:10.772Z",
       "scheduleNote": "Effective earliest opportunity after delayed previous release; retain original releaseAt and require basic editorial approval."
+    },
+    {
+      "order": 6,
+      "slug": "yollo-two-shot-character-look-sheet",
+      "title": "Yollo AI Image Prompts: Keep a Two-Shot Look Sheet",
+      "readerQuestion": "How do I write two Yollo image prompts for the same fictional character without confusing outfit and setting changes?",
+      "releaseAt": "2026-11-19T16:03:51.899Z",
+      "notBefore": "2026-11-19T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "c38fdfd36ee80a179d747f651030d3cad11d7d45f4ad03bd059e8854f7747f9f",
+      "wordCount": 288,
+      "editorialIntent": "Prepare two prompts for the same fictional character and check the features that carry over from one scene to the next.",
+      "sources": [
+        [
+          "Yollo AI product overview and FAQ",
+          "https://www.yollo.ai/"
+        ],
+        [
+          "Yollo app Terms of Use",
+          "https://app.yollo.ai/user-agreement.html"
+        ]
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "yollo-persona-speaker-name-check",
+      "title": "Yollo Persona Setup: Keep the Two Speakers Easy to Tell Apart",
+      "readerQuestion": "Which details belong to my Yollo Persona and which belong to the AI character?",
+      "releaseAt": "2026-11-26T16:03:51.899Z",
+      "notBefore": "2026-11-26T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "0e752b72a219da7d5d859ee0dc1f2d698736d92f51c19d3a85a7afcd6ea8a794",
+      "wordCount": 300,
+      "editorialIntent": "Use a compact speaker note to prevent the user Persona and the AI character from sharing the same name or job by accident.",
+      "sources": [
+        [
+          "Yollo AI product overview and FAQ",
+          "https://www.yollo.ai/"
+        ],
+        [
+          "Yollo app overview",
+          "https://app.yollo.ai/"
+        ]
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "yollo-video-version-notes-local-library",
+      "title": "Yollo Video Versions: Keep the Clip With Its Shot Notes",
+      "readerQuestion": "How do I distinguish a final Yollo video from retries once it is in my local files?",
+      "releaseAt": "2026-12-03T16:03:51.899Z",
+      "notBefore": "2026-12-03T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "5b67ff0d7f0c23cf50924bb034920e41ac9fd78f8f84adcf6ce7f02efba84da5",
+      "wordCount": 286,
+      "editorialIntent": "Give a saved clip a shot name, version and decision note so you can recover the correct file when a project has several takes.",
+      "sources": [
+        [
+          "Yollo app overview",
+          "https://app.yollo.ai/"
+        ],
+        [
+          "Yollo app Terms of Use",
+          "https://app.yollo.ai/user-agreement.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

@@ -202,6 +202,168 @@
         }
       ],
       "certificateDigest": "c9422a4847d1d9787837c79aa605261b8ac9fb3e27a8836d69eea063ab1e97e8"
+    },
+    "yollo-two-shot-character-look-sheet": {
+      "schemaVersion": 1,
+      "domain": "yolloai.fun",
+      "slug": "yollo-two-shot-character-look-sheet",
+      "order": 6,
+      "releaseAt": "2026-11-19T16:03:51.899Z",
+      "activationAt": "2026-11-19T16:03:51.899Z",
+      "contentSha256": "c38fdfd36ee80a179d747f651030d3cad11d7d45f4ad03bd059e8854f7747f9f",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T10:08:30.972Z",
+      "factsCheckedAt": "2026-11-16T10:06:41.000Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Yollo AI product overview and FAQ",
+          "url": "https://www.yollo.ai/",
+          "note": "The public product page distinguishes image and video generation and describes the user's Persona name and personality as separate from the AI character.",
+          "checkedAt": "2026-11-16T10:06:41.000Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/yollo-two-shot-character-look-sheet.json",
+              "sha256": "de2d8b9324d17be746582aae92766ece9219fe5c82f7b83d79b582916010cfdb"
+            }
+          ]
+        },
+        {
+          "name": "Yollo app Terms of Use",
+          "url": "https://app.yollo.ai/user-agreement.html",
+          "note": "Sections 3–5 describe changeable service storage limits and rules on likeness, privacy and intellectual property. They do not establish availability of any specific export function.",
+          "checkedAt": "2026-11-16T10:06:41.000Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/yollo-two-shot-character-look-sheet.json",
+              "sha256": "de2d8b9324d17be746582aae92766ece9219fe5c82f7b83d79b582916010cfdb"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "70f13eb977b2339a6f00a6f14c91c500c68447c485d8a3482471b9c0f79c92b1"
+    },
+    "yollo-persona-speaker-name-check": {
+      "schemaVersion": 1,
+      "domain": "yolloai.fun",
+      "slug": "yollo-persona-speaker-name-check",
+      "order": 7,
+      "releaseAt": "2026-11-26T16:03:51.899Z",
+      "activationAt": "2026-11-26T16:03:51.899Z",
+      "contentSha256": "0e752b72a219da7d5d859ee0dc1f2d698736d92f51c19d3a85a7afcd6ea8a794",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T10:08:30.972Z",
+      "factsCheckedAt": "2026-11-16T10:06:41.000Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Yollo AI product overview and FAQ",
+          "url": "https://www.yollo.ai/",
+          "note": "The public product page distinguishes image and video generation and describes the user's Persona name and personality as separate from the AI character.",
+          "checkedAt": "2026-11-16T10:06:41.000Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/yollo-persona-speaker-name-check.json",
+              "sha256": "2c3c8403ce90bf353ae3f202ac8b2ebf4f3ea776730ccff2233a8ce6fe538239"
+            }
+          ]
+        },
+        {
+          "name": "Yollo app overview",
+          "url": "https://app.yollo.ai/",
+          "note": "App publisher landing page describes AI roleplay with image and video generation. It makes no promise of a metadata manifest or durable project archive.",
+          "checkedAt": "2026-11-16T10:06:41.000Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/yollo-persona-speaker-name-check.json",
+              "sha256": "2c3c8403ce90bf353ae3f202ac8b2ebf4f3ea776730ccff2233a8ce6fe538239"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "af8438945f66b94138ebfb06c9c2c1db8d0c12f5378fa3f003b63cb4616c2bd2"
+    },
+    "yollo-video-version-notes-local-library": {
+      "schemaVersion": 1,
+      "domain": "yolloai.fun",
+      "slug": "yollo-video-version-notes-local-library",
+      "order": 8,
+      "releaseAt": "2026-12-03T16:03:51.899Z",
+      "activationAt": "2026-12-03T16:03:51.899Z",
+      "contentSha256": "5b67ff0d7f0c23cf50924bb034920e41ac9fd78f8f84adcf6ce7f02efba84da5",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T10:08:30.972Z",
+      "factsCheckedAt": "2026-11-16T10:06:41.000Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Yollo app overview",
+          "url": "https://app.yollo.ai/",
+          "note": "App publisher landing page describes AI roleplay with image and video generation. It makes no promise of a metadata manifest or durable project archive.",
+          "checkedAt": "2026-11-16T10:06:41.000Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/yollo-video-version-notes-local-library.json",
+              "sha256": "187d72189db6ebe9144246208a6a35180872c162614a5c59f9b0651c074a72d4"
+            }
+          ]
+        },
+        {
+          "name": "Yollo app Terms of Use",
+          "url": "https://app.yollo.ai/user-agreement.html",
+          "note": "Sections 3–5 describe changeable service storage limits and rules on likeness, privacy and intellectual property. They do not establish availability of any specific export function.",
+          "checkedAt": "2026-11-16T10:06:41.000Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/yollo-video-version-notes-local-library.json",
+              "sha256": "187d72189db6ebe9144246208a6a35180872c162614a5c59f9b0651c074a72d4"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "4181fd4c85f2ef2bf3c810656ad82a41426884d795fc3873822770ca83d37d4f"
     }
   }
 }

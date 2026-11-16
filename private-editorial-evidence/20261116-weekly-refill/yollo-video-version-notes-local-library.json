@@ -1,0 +1,38 @@
+{
+  "domain": "yolloai.fun",
+  "slug": "yollo-video-version-notes-local-library",
+  "order": 8,
+  "reviewedAt": "2026-11-16T10:08:30.972Z",
+  "factsCheckedAt": "2026-11-16T10:06:41.000Z",
+  "contentSha256": "5b67ff0d7f0c23cf50924bb034920e41ac9fd78f8f84adcf6ce7f02efba84da5",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-03T16:03:51.899Z",
+  "readerQuestion": "How do I distinguish a final Yollo video from retries once it is in my local files?",
+  "applicableClaims": [
+    {
+      "name": "Yollo app overview",
+      "url": "https://app.yollo.ai/",
+      "note": "App publisher landing page describes AI roleplay with image and video generation. It makes no promise of a metadata manifest or durable project archive."
+    },
+    {
+      "name": "Yollo app Terms of Use",
+      "url": "https://app.yollo.ai/user-agreement.html",
+      "note": "Sections 3–5 describe changeable service storage limits and rules on likeness, privacy and intellectual property. They do not establish availability of any specific export function."
+    }
+  ],
+  "exampleType": "Original illustrative workflow",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-16-weekly-refill/sites/yolloai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-yollo-video-version-notes-local-library.png",
+    "sha256": "7d8cd3c12271217c0af670d39dfa5c40fb3e79e736f6eb7d9c1e492ca6766b08",
+    "type": "Original editorial diagram",
+    "alt": "A clip record pairs the shot and take with the approval reason and the local file that you can open."
+  },
+  "editorialReview": {
+    "readerAction": "Give a saved clip a shot name, version and decision note so you can recover the correct file when a project has several takes.",
+    "wordCount": 286,
+    "factBasis": "Primary sources and an explicitly fictional example. No product operation is claimed.",
+    "sourceLinksKeptInPrivateEvidence": true,
+    "productionReview": "The compiled Worker, all release boundaries and formal site are checked separately."
+  }
+}

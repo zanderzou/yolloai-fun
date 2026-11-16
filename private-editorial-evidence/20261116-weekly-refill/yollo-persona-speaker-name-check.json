@@ -1,0 +1,38 @@
+{
+  "domain": "yolloai.fun",
+  "slug": "yollo-persona-speaker-name-check",
+  "order": 7,
+  "reviewedAt": "2026-11-16T10:08:30.972Z",
+  "factsCheckedAt": "2026-11-16T10:06:41.000Z",
+  "contentSha256": "0e752b72a219da7d5d859ee0dc1f2d698736d92f51c19d3a85a7afcd6ea8a794",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-11-26T16:03:51.899Z",
+  "readerQuestion": "Which details belong to my Yollo Persona and which belong to the AI character?",
+  "applicableClaims": [
+    {
+      "name": "Yollo AI product overview and FAQ",
+      "url": "https://www.yollo.ai/",
+      "note": "The public product page distinguishes image and video generation and describes the user's Persona name and personality as separate from the AI character."
+    },
+    {
+      "name": "Yollo app overview",
+      "url": "https://app.yollo.ai/",
+      "note": "App publisher landing page describes AI roleplay with image and video generation. It makes no promise of a metadata manifest or durable project archive."
+    }
+  ],
+  "exampleType": "Original illustrative workflow",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-16-weekly-refill/sites/yolloai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-yollo-persona-speaker-name-check.png",
+    "sha256": "64c8bcaeac27a857ab139c66ea06bcf51380bf9e035ad28ec0d109dd8e70931b",
+    "type": "Original editorial diagram",
+    "alt": "Specify the user's Persona and the AI character separately, then check both roles in an opening exchange."
+  },
+  "editorialReview": {
+    "readerAction": "Use a compact speaker note to prevent the user Persona and the AI character from sharing the same name or job by accident.",
+    "wordCount": 300,
+    "factBasis": "Primary sources and an explicitly fictional example. No product operation is claimed.",
+    "sourceLinksKeptInPrivateEvidence": true,
+    "productionReview": "The compiled Worker, all release boundaries and formal site are checked separately."
+  }
+}
