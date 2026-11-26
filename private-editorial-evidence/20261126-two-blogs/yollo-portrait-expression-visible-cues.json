@@ -1,0 +1,53 @@
+{
+  "domain": "yolloai.fun",
+  "slug": "yollo-portrait-expression-visible-cues",
+  "order": 10,
+  "reviewedAt": "2026-11-26T11:49:18.483Z",
+  "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+  "contentSha256": "857388c84160a9357f3ba09d8ad4f0d7c917896773b58f1aea778373fcff2d14",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-17T16:03:51.899Z",
+  "readerQuestion": "Why does a portrait requested as confident or friendly sometimes show an expression that feels wrong?",
+  "applicableClaims": [
+    {
+      "name": "Yollo official image-generator overview",
+      "url": "https://www.yollo.ai/generate-image",
+      "note": "Read text-to-image prompt subject/setting/style/color/light guidance. Original adult text-only concepts, no uploaded image or claimed product result, no guaranteed control or face preservation.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1161view6;turn1162view3"
+    },
+    {
+      "name": "Yollo official website: roleplay and image features",
+      "url": "https://www.yollo.ai/",
+      "note": "Read public website roleplay and image tools. Universal free/no-signup/unrestricted/4K/200000/ten-model/perfect memory claims not adopted; browser/app feature parity not assumed.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1160view4"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/yolloai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-yollo-portrait-expression-visible-cues.webp",
+    "sha256": "94ea1edd2bfc789094db4c82dba14af5413e502617a05d336d2f3eaa7bfa2c85",
+    "originalPngSha256": "84de29ecb19e5bc040a4fe5661daf2f89b68e5ce9f7c13082e454e3183e3ce04",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "Three original portraits show the same adult fictional woman with a relaxed neutral expression, a small closed-lip smile and an attentive raised-brow expression.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Translate a broad mood word into a few visible facial cues, keep the rest of the brief steady and inspect the actual result.",
+    "wordCount": 369,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "Why does a portrait requested as confident or friendly sometimes show an expression that feels wrong?",
+      "independentValue": "Translate a broad mood word into a few visible facial cues, keep the rest of the brief steady and inspect the actual result.",
+      "image": "Three original portraits show the same adult fictional woman with a relaxed neutral expression, a small closed-lip smile and an attentive raised-brow expression.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

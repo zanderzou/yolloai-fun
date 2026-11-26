@@ -212,6 +212,56 @@
           "https://app.yollo.ai/user-agreement.html"
         ]
       ]
+    },
+    {
+      "order": 9,
+      "slug": "yollo-story-to-image-one-visible-moment",
+      "title": "From a Yollo Story to an Image: Choose One Visible Moment",
+      "readerQuestion": "How do I turn a paragraph of roleplay into an image brief without asking for several conflicting actions at once?",
+      "releaseAt": "2026-12-10T16:03:51.899Z",
+      "notBefore": "2026-12-10T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "76595d6c68947b12b96e10e1de18e504511e1c11b583291154c795c86bee8c40",
+      "wordCount": 365,
+      "editorialIntent": "Select one moment, describe only what can be seen and keep private intentions or future events out of the visible scene description.",
+      "sources": [
+        [
+          "Yollo official website: roleplay and image features",
+          "https://www.yollo.ai/"
+        ],
+        [
+          "Yollo official image-generator overview",
+          "https://www.yollo.ai/generate-image"
+        ]
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "yollo-portrait-expression-visible-cues",
+      "title": "Yollo Portrait Expressions: Describe the Face You Want to See",
+      "readerQuestion": "Why does a portrait requested as confident or friendly sometimes show an expression that feels wrong?",
+      "releaseAt": "2026-12-17T16:03:51.899Z",
+      "notBefore": "2026-12-17T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "857388c84160a9357f3ba09d8ad4f0d7c917896773b58f1aea778373fcff2d14",
+      "wordCount": 369,
+      "editorialIntent": "Translate a broad mood word into a few visible facial cues, keep the rest of the brief steady and inspect the actual result.",
+      "sources": [
+        [
+          "Yollo official image-generator overview",
+          "https://www.yollo.ai/generate-image"
+        ],
+        [
+          "Yollo official website: roleplay and image features",
+          "https://www.yollo.ai/"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
