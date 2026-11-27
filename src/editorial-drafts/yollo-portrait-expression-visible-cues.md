@@ -2,7 +2,7 @@
 title: "Yollo Portrait Expressions: Describe the Face You Want to See"
 description: "Translate a broad mood word into a few visible facial cues, keep the rest of the brief steady and inspect the actual result."
 publishDate: "2026-12-18"
-updatedDate: "2026-12-18"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Translate a broad mood word into a few visible facial cues, keep the rest of the brief steady and inspect the actual result."

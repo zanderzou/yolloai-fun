@@ -2,7 +2,7 @@
 title: "From a Yollo Story to an Image: Choose One Visible Moment"
 description: "Select one moment, describe only what can be seen and keep private intentions or future events out of the visible scene description."
 publishDate: "2026-12-11"
-updatedDate: "2026-12-11"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Select one moment, describe only what can be seen and keep private intentions or future events out of the visible scene description."

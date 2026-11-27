@@ -224,7 +224,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "76595d6c68947b12b96e10e1de18e504511e1c11b583291154c795c86bee8c40",
+      "reviewedSha256": "3ab39f1841e1cc3fb9b505eef414f5acd9760062542a83bfe0f7b7db32ba4fda",
       "wordCount": 365,
       "editorialIntent": "Select one moment, describe only what can be seen and keep private intentions or future events out of the visible scene description.",
       "sources": [
@@ -249,7 +249,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "857388c84160a9357f3ba09d8ad4f0d7c917896773b58f1aea778373fcff2d14",
+      "reviewedSha256": "da8bc2468f4bc035cad2b244ed060dbf37a03911e7926c3fe4f37bfd07a7872e",
       "wordCount": 369,
       "editorialIntent": "Translate a broad mood word into a few visible facial cues, keep the rest of the brief steady and inspect the actual result.",
       "sources": [
@@ -260,6 +260,56 @@
         [
           "Yollo official website: roleplay and image features",
           "https://www.yollo.ai/"
+        ]
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "yollo-character-generator-review-portrait-profile-greeting",
+      "title": "Review the Portrait, Profile and Greeting in a Yollo Character Draft",
+      "readerQuestion": "How can I review a Yollo character package before using it in a story or listing it publicly?",
+      "releaseAt": "2026-12-24T16:03:51.899Z",
+      "notBefore": "2026-12-24T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "924e6c1085524c2fedfd1e8964cdb73a5ee166d93caf4ece7fd0bc7ec6877a08",
+      "wordCount": 277,
+      "editorialIntent": "Give the character one lasting role and an immediate task, then compare the generated portrait, profile and greeting with that brief.",
+      "sources": [
+        [
+          "Yollo official character creation page",
+          "https://www.yollo.ai/create-bot"
+        ],
+        [
+          "Yollo Terms of Service",
+          "https://www.yollo.ai/terms"
+        ]
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "yollo-video-one-action-fixed-camera-prompt",
+      "title": "Plan One Visible Action in a Yollo Text-to-Video Prompt",
+      "readerQuestion": "How do I describe a short Yollo video so I can tell whether the motion completed?",
+      "releaseAt": "2026-12-31T16:03:51.899Z",
+      "notBefore": "2026-12-31T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "74b9bcb1a3a4976023629408811136db09575b5dbb3f1a3891c10623035a644f",
+      "wordCount": 283,
+      "editorialIntent": "Set a starting state and an ending state around one ordinary action, then check those states and the camera in the clip.",
+      "sources": [
+        [
+          "Yollo official video generator overview",
+          "https://www.yollo.ai/generate-video"
+        ],
+        [
+          "Yollo official image generator overview",
+          "https://www.yollo.ai/generate-image"
         ]
       ]
     }

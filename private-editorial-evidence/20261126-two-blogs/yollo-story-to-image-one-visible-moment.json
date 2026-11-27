@@ -4,7 +4,7 @@
   "order": 9,
   "reviewedAt": "2026-11-26T11:49:18.483Z",
   "factsCheckedAt": "2026-11-26T11:49:18.483Z",
-  "contentSha256": "76595d6c68947b12b96e10e1de18e504511e1c11b583291154c795c86bee8c40",
+  "contentSha256": "3ab39f1841e1cc3fb9b505eef414f5acd9760062542a83bfe0f7b7db32ba4fda",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-10T16:03:51.899Z",
   "readerQuestion": "How do I turn a paragraph of roleplay into an image brief without asking for several conflicting actions at once?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:15:29.641Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "76595d6c68947b12b96e10e1de18e504511e1c11b583291154c795c86bee8c40",
+    "previousCertificateDigest": "e10546f25a38eb93c308e549975730b92e22b8cd7967e108b8bfe817549dc2db",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }

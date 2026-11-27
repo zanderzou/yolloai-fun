@@ -372,7 +372,7 @@
       "order": 9,
       "releaseAt": "2026-12-10T16:03:51.899Z",
       "activationAt": "2026-12-10T16:03:51.899Z",
-      "contentSha256": "76595d6c68947b12b96e10e1de18e504511e1c11b583291154c795c86bee8c40",
+      "contentSha256": "3ab39f1841e1cc3fb9b505eef414f5acd9760062542a83bfe0f7b7db32ba4fda",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -400,7 +400,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/yollo-story-to-image-one-visible-moment.json",
-              "sha256": "d19108803b4608fca5fb29aad3884bd8ed4b5e21e368a6f9fd445cddda95b188"
+              "sha256": "2a5ec0127a6696c0cc0f14c0da8822822241c3d48dcb5ffa17e6d19e3d82e69e"
             }
           ]
         },
@@ -415,13 +415,13 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/yollo-story-to-image-one-visible-moment.json",
-              "sha256": "d19108803b4608fca5fb29aad3884bd8ed4b5e21e368a6f9fd445cddda95b188"
+              "sha256": "2a5ec0127a6696c0cc0f14c0da8822822241c3d48dcb5ffa17e6d19e3d82e69e"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "e10546f25a38eb93c308e549975730b92e22b8cd7967e108b8bfe817549dc2db"
+      "certificateDigest": "04c697d7c67aa9da7ac82f9d8a91b18fad57fe277a02e4e0b9902dbdcfeb996c"
     },
     "yollo-portrait-expression-visible-cues": {
       "schemaVersion": 1,
@@ -430,7 +430,7 @@
       "order": 10,
       "releaseAt": "2026-12-17T16:03:51.899Z",
       "activationAt": "2026-12-17T16:03:51.899Z",
-      "contentSha256": "857388c84160a9357f3ba09d8ad4f0d7c917896773b58f1aea778373fcff2d14",
+      "contentSha256": "da8bc2468f4bc035cad2b244ed060dbf37a03911e7926c3fe4f37bfd07a7872e",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -458,7 +458,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/yollo-portrait-expression-visible-cues.json",
-              "sha256": "02fcd5eb17e8c449f4f31f4bab813888fb54fca39d3879c84ad7930db1e01f60"
+              "sha256": "6e63b9520954edc4cf4791480bc515878d03f027df1456df3193c6370d37f1be"
             }
           ]
         },
@@ -473,13 +473,147 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/yollo-portrait-expression-visible-cues.json",
-              "sha256": "02fcd5eb17e8c449f4f31f4bab813888fb54fca39d3879c84ad7930db1e01f60"
+              "sha256": "6e63b9520954edc4cf4791480bc515878d03f027df1456df3193c6370d37f1be"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "a9a2c5ead9a3bc65fb4f1081fd39f0eec2e2eddc3ff9d9620c2b01cc0df3795d"
+      "certificateDigest": "c2d4cb06b312e9cc103252c7709b5485e9316853043df1d3b480966684f6abb5"
+    },
+    "yollo-character-generator-review-portrait-profile-greeting": {
+      "schemaVersion": 1,
+      "domain": "yolloai.fun",
+      "slug": "yollo-character-generator-review-portrait-profile-greeting",
+      "order": 11,
+      "releaseAt": "2026-12-24T16:03:51.899Z",
+      "activationAt": "2026-12-24T16:03:51.899Z",
+      "contentSha256": "924e6c1085524c2fedfd1e8964cdb73a5ee166d93caf4ece7fd0bc7ec6877a08",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:15:20.188Z",
+      "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Yollo official character creation page",
+          "url": "https://www.yollo.ai/create-bot",
+          "note": "Opened the creator page and read its description, style, optional image prompt and declared results: image, profile, greeting, tags and category. No generation run, account operation, preset count or plan entitlement claimed.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1210view0;turn1215view0",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/yollo-character-generator-review-portrait-profile-greeting.json",
+              "sha256": "22234a43c2d6ea48dda1b10ff446aadbb4e1f82f837e9910ca82fce6592bf22d"
+            }
+          ]
+        },
+        {
+          "name": "Yollo Terms of Service",
+          "url": "https://www.yollo.ai/terms",
+          "note": "Opened current User Content, Content Public Visibility, and Characters and Generations sections. Uses those sections as pointers for a reader considering visibility and listing, with no broad privacy, ownership or legal conclusion.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1210view3;turn1215view2",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/yollo-character-generator-review-portrait-profile-greeting.json",
+              "sha256": "22234a43c2d6ea48dda1b10ff446aadbb4e1f82f837e9910ca82fce6592bf22d"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "f31bae8f7b19792c1303e00b64db10239a6b51f55bb12cb17d8de2608fc9108c"
+    },
+    "yollo-video-one-action-fixed-camera-prompt": {
+      "schemaVersion": 1,
+      "domain": "yolloai.fun",
+      "slug": "yollo-video-one-action-fixed-camera-prompt",
+      "order": 12,
+      "releaseAt": "2026-12-31T16:03:51.899Z",
+      "activationAt": "2026-12-31T16:03:51.899Z",
+      "contentSha256": "74b9bcb1a3a4976023629408811136db09575b5dbb3f1a3891c10623035a644f",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:15:20.188Z",
+      "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Yollo official video generator overview",
+          "url": "https://www.yollo.ai/generate-video",
+          "note": "Opened current source sections on text-to-video and image-to-video. Guidance is a proposed text-only exercise for wholly original fiction. Marketing claims about speed, cost, resolution, unrestricted access and privacy are not adopted.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1210view1;turn1215view1",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/yollo-video-one-action-fixed-camera-prompt.json",
+              "sha256": "9a10e0966acacbf50ad1be27ceb2e24d332486eafc53b203b05e97399bb70ac7"
+            }
+          ]
+        },
+        {
+          "name": "Yollo official image generator overview",
+          "url": "https://www.yollo.ai/generate-image",
+          "note": "Opened the image overview. It describes a text prompt for a still image. The distinction between camera-readable elements in a still and temporal checks in a clip is editorial advice.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1210view2",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/yollo-video-one-action-fixed-camera-prompt.json",
+              "sha256": "9a10e0966acacbf50ad1be27ceb2e24d332486eafc53b203b05e97399bb70ac7"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "190206966d50871ce99b575ccb8c7988df5acae541568d859d93d86404fc34e5"
+    }
+  },
+  "activationReceipts": {
+    "yollo-persona-speaker-name-check": {
+      "domain": "yolloai.fun",
+      "slug": "yollo-persona-speaker-name-check",
+      "releaseAt": "2026-11-26T16:03:51.899Z",
+      "activationAt": "2026-11-26T16:03:51.899Z",
+      "contentSha256": "0e752b72a219da7d5d859ee0dc1f2d698736d92f51c19d3a85a7afcd6ea8a794",
+      "certificateDigest": "af8438945f66b94138ebfb06c9c2c1db8d0c12f5378fa3f003b63cb4616c2bd2",
+      "deployedAt": "2026-11-26T11:57:54.105463Z",
+      "productionVerifiedAt": "2026-11-27T00:56:55.468Z",
+      "evidence": [
+        {
+          "path": "private-editorial-evidence/20261127-activations/yollo-persona-speaker-name-check.json",
+          "sha256": "3fa39e0c0c927724b9120b6c40500f690feaf23458e6358b45f0e77d58dd4058"
+        }
+      ]
     }
   }
 }
