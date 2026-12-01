@@ -596,6 +596,58 @@
       ],
       "observations": [],
       "certificateDigest": "190206966d50871ce99b575ccb8c7988df5acae541568d859d93d86404fc34e5"
+    },
+    "yollo-video-design-a-loop-with-matching-endpoints": {
+      "schemaVersion": 1,
+      "domain": "yolloai.fun",
+      "slug": "yollo-video-design-a-loop-with-matching-endpoints",
+      "order": 13,
+      "releaseAt": "2027-01-07T16:03:51.899Z",
+      "activationAt": "2027-01-07T16:03:51.899Z",
+      "contentSha256": "bb874a414bc9cb38d74b02139af6434853632a86862e147ef43a409929f07656",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:51:37.306Z",
+      "factsCheckedAt": "2026-12-01T09:51:37.306Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "yollo.ai — generate video",
+          "url": "https://www.yollo.ai/generate-video",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/yollo-video-design-a-loop-with-matching-endpoints.json",
+              "sha256": "4b2eafe8a17cb33b889d882df0430b0eea86cfe5a70a8ca0bd070ce8c6c1f879"
+            }
+          ]
+        },
+        {
+          "name": "adobe.com — what is continuity editing in film.html",
+          "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/yollo-video-design-a-loop-with-matching-endpoints.json",
+              "sha256": "4b2eafe8a17cb33b889d882df0430b0eea86cfe5a70a8ca0bd070ce8c6c1f879"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "4dfc39e5e6ee13d78339df68d42412149d21b5da2675369e9c1b2b65b1c93453"
     }
   },
   "activationReceipts": {

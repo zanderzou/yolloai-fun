@@ -312,6 +312,31 @@
           "https://www.yollo.ai/generate-image"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "yollo-video-design-a-loop-with-matching-endpoints",
+      "title": "How to Plan a Yollo AI Clip That Can Loop Cleanly",
+      "readerQuestion": "How to Plan a Yollo AI Clip That Can Loop Cleanly",
+      "releaseAt": "2027-01-07T16:03:51.899Z",
+      "notBefore": "2027-01-07T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "bb874a414bc9cb38d74b02139af6434853632a86862e147ef43a409929f07656",
+      "wordCount": 274,
+      "editorialIntent": "Choose a repeating motion and compare its end pose, light and movement direction with the opening before trimming the loop.",
+      "sources": [
+        [
+          "yollo.ai — generate video",
+          "https://www.yollo.ai/generate-video"
+        ],
+        [
+          "adobe.com — what is continuity editing in film.html",
+          "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

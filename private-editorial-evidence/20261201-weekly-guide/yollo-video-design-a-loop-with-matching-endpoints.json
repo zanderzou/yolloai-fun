@@ -1,0 +1,54 @@
+{
+  "domain": "yolloai.fun",
+  "slug": "yollo-video-design-a-loop-with-matching-endpoints",
+  "order": 13,
+  "releaseAt": "2027-01-07T16:03:51.899Z",
+  "reviewedAt": "2026-12-01T09:51:37.306Z",
+  "contentSha256": "bb874a414bc9cb38d74b02139af6434853632a86862e147ef43a409929f07656",
+  "readerTask": "Choose a repeating motion and compare its end pose, light and movement direction with the opening before trimming the loop.",
+  "sources": [
+    {
+      "url": "https://www.yollo.ai/generate-video",
+      "note": "Yollo describes its separate image-to-video and text-to-video starting points.",
+      "checkedAt": "2026-12-01",
+      "name": "yollo.ai — generate video"
+    },
+    {
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+      "note": "Adobe describes continuity editing across shots and the value of maintaining a coherent action.",
+      "checkedAt": "2026-12-01",
+      "name": "adobe.com — what is continuity editing in film.html"
+    }
+  ],
+  "articleReview": {
+    "domain": "yolloai.fun",
+    "slug": "yollo-video-design-a-loop-with-matching-endpoints",
+    "guideSha256": "45b49bd136e9cfd6f36b817cb65624693f7cf4d8a9138c0f05ee88418bcaff99",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "The stripe on a parasol allows a reader to choose two matching phases and avoid duplicating the end frame.",
+    "checkedAt": "2026-12-01T09:08:45.922Z",
+    "sourceUrls": [
+      "https://www.yollo.ai/generate-video",
+      "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
+    ],
+    "nearbyTopicsReviewed": [
+      "yollo-persona-speaker-name-check",
+      "yollo-cancel-subscription-payment-channel",
+      "yollo-portrait-expression-visible-cues"
+    ]
+  },
+  "illustration": {
+    "alt": "Three storyboard frames show a performer turning a striped parasol, providing landmarks for comparing a loop's seam.",
+    "sha256": "d726bcd3237d8ec310a13581fb30b6af54b7809f2c259e29627164823c23689e",
+    "path": "public/assets/editorial-yollo-video-design-a-loop-with-matching-endpoints.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-01f64d10-f561-4ef5-b19a-2ab7d8485b63.png",
+    "checkedAt": "2026-12-01T09:24:57.783952+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}
