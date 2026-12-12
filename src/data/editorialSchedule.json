@@ -337,6 +337,35 @@
           "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "yollo-storyboard-screen-direction",
+      "title": "Yollo AI Storyboards: Keep Two Speakers Facing Each Other",
+      "readerQuestion": "How do I keep two generated close-ups looking like parts of the same conversation?",
+      "releaseAt": "2027-01-14T16:03:51.899Z",
+      "notBefore": "2027-01-14T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "d8e4f9c2ea3c6f00dfd60ac3fe0eb61821fd0817b1c8e61237467fa99a349168",
+      "wordCount": 1118,
+      "editorialIntent": "Plan a wide shot and two close-ups with consistent eye direction, using a simple overhead sketch and a fictional conversation at a map table.",
+      "sources": [
+        [
+          "Yollo AI product overview",
+          "https://www.yollo.ai/"
+        ],
+        [
+          "Adobe: the 180-degree rule",
+          "https://www.adobe.com/uk/creativecloud/video/discover/what-is-the-180-degree-rule.html"
+        ],
+        [
+          "Adobe: how to get started on storyboarding",
+          "https://www.adobe.com/creativecloud/video/discover/storyboarding.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

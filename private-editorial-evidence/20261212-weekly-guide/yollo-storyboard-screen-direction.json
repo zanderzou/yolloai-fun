@@ -1,0 +1,37 @@
+{
+  "domain": "yolloai.fun",
+  "slug": "yollo-storyboard-screen-direction",
+  "reviewedAt": "2026-12-12T03:01:02.001Z",
+  "releaseAt": "2027-01-14T16:03:51.899Z",
+  "contentSha256": "d8e4f9c2ea3c6f00dfd60ac3fe0eb61821fd0817b1c8e61237467fa99a349168",
+  "bodyWords": 1118,
+  "sources": [
+    {
+      "name": "Yollo AI product overview",
+      "url": "https://www.yollo.ai/",
+      "checkedAt": "2026-12-12T02:47:00.000Z",
+      "supports": "Lists text-to-image and video generation. The article treats each framing instruction as an authoring suggestion."
+    },
+    {
+      "name": "Adobe: the 180-degree rule",
+      "url": "https://www.adobe.com/uk/creativecloud/video/discover/what-is-the-180-degree-rule.html",
+      "checkedAt": "2026-12-12T02:47:00.000Z",
+      "supports": "Explains why keeping the camera on one side of the line connecting speakers maintains spatial continuity."
+    },
+    {
+      "name": "Adobe: how to get started on storyboarding",
+      "url": "https://www.adobe.com/creativecloud/video/discover/storyboarding.html",
+      "checkedAt": "2026-12-12T02:47:00.000Z",
+      "supports": "Describes using a series of shots to plan a scene before production."
+    }
+  ],
+  "editorialReview": "Original map-table comparison, directional lines, alternative repair cases and a concrete three-frame review. No account, generation result or control claimed.",
+  "readerTask": "How do I keep two generated close-ups looking like parts of the same conversation?",
+  "illustration": {
+    "path": "public/assets/editorial-yollo-storyboard-screen-direction.webp",
+    "sha256": "a8c725276ce64739f43910be15b5cc8d4c20ff4ddf8b11ee4da68af165c97d2d",
+    "alt": "Overhead map table with Ivo and Mara opposite each other. Both camera positions sit below the line joining the speakers.",
+    "originalSha256": "2f396f2b5359c77e1a2a8a67af3355889c2b23be90e5ca12f96db6b0c39710e2"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

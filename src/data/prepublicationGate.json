@@ -648,6 +648,73 @@
       ],
       "observations": [],
       "certificateDigest": "4dfc39e5e6ee13d78339df68d42412149d21b5da2675369e9c1b2b65b1c93453"
+    },
+    "yollo-storyboard-screen-direction": {
+      "schemaVersion": 1,
+      "domain": "yolloai.fun",
+      "slug": "yollo-storyboard-screen-direction",
+      "order": 14,
+      "releaseAt": "2027-01-14T16:03:51.899Z",
+      "activationAt": "2027-01-14T16:03:51.899Z",
+      "contentSha256": "d8e4f9c2ea3c6f00dfd60ac3fe0eb61821fd0817b1c8e61237467fa99a349168",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:01:02.001Z",
+      "factsCheckedAt": "2026-12-12T03:01:02.001Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Yollo AI product overview",
+          "url": "https://www.yollo.ai/",
+          "checkedAt": "2026-12-12T02:47:00.000Z",
+          "supports": "Lists text-to-image and video generation. The article treats each framing instruction as an authoring suggestion.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/yollo-storyboard-screen-direction.json",
+              "sha256": "90547ca7e8bb2ae12723e6fc06b442f9feb49c2d9e146d963172362a5709760d"
+            }
+          ]
+        },
+        {
+          "name": "Adobe: the 180-degree rule",
+          "url": "https://www.adobe.com/uk/creativecloud/video/discover/what-is-the-180-degree-rule.html",
+          "checkedAt": "2026-12-12T02:47:00.000Z",
+          "supports": "Explains why keeping the camera on one side of the line connecting speakers maintains spatial continuity.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/yollo-storyboard-screen-direction.json",
+              "sha256": "90547ca7e8bb2ae12723e6fc06b442f9feb49c2d9e146d963172362a5709760d"
+            }
+          ]
+        },
+        {
+          "name": "Adobe: how to get started on storyboarding",
+          "url": "https://www.adobe.com/creativecloud/video/discover/storyboarding.html",
+          "checkedAt": "2026-12-12T02:47:00.000Z",
+          "supports": "Describes using a series of shots to plan a scene before production.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/yollo-storyboard-screen-direction.json",
+              "sha256": "90547ca7e8bb2ae12723e6fc06b442f9feb49c2d9e146d963172362a5709760d"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "2e6f0c71eba01c58d5b961371f5a74c448fa4dd4d177c7c5290b5a658de8e5b9"
     }
   },
   "activationReceipts": {
