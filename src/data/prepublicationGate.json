@@ -715,6 +715,60 @@
       ],
       "observations": [],
       "certificateDigest": "2e6f0c71eba01c58d5b961371f5a74c448fa4dd4d177c7c5290b5a658de8e5b9"
+    },
+    "yollo-video-character-entrance": {
+      "schemaVersion": 1,
+      "domain": "yolloai.fun",
+      "slug": "yollo-video-character-entrance",
+      "order": 15,
+      "releaseAt": "2027-01-21T16:03:51.899Z",
+      "activationAt": "2027-01-21T16:03:51.899Z",
+      "contentSha256": "52f55c69871cd7ac4f972d12446180de28d44e40443e5d8e1b2be933242805ac",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T16:00:50.131Z",
+      "factsCheckedAt": "2026-12-19T16:00:50.131Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "FFmpeg Filters Documentation",
+          "url": "https://ffmpeg.org/ffmpeg-filters.html",
+          "checkedAt": "2026-12-19T15:14:59.959Z",
+          "supports": "Video frame selection and trimming for inspecting the arrival and end of a shot.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/yollo-video-character-entrance.json",
+              "sha256": "85015c97190c43bc74b8ee20bf4287b02972a82ea33bf6ef72b312a1f8696fd2"
+            }
+          ]
+        },
+        {
+          "name": "Understanding Success Criterion 1.3.2: Meaningful Sequence | WAI | W3C",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html",
+          "checkedAt": "2026-12-19T15:15:13.907Z",
+          "supports": "Retaining the order of a meaningful sequence in alternative presentations.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/yollo-video-character-entrance.json",
+              "sha256": "85015c97190c43bc74b8ee20bf4287b02972a82ea33bf6ef72b312a1f8696fd2"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "864409e30360534346005f5bf127f56e46561b6c83dd9e08a804605be02f9319"
     }
   },
   "activationReceipts": {

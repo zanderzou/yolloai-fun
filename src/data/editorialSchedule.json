@@ -366,6 +366,31 @@
           "https://www.adobe.com/creativecloud/video/discover/storyboarding.html"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "yollo-video-character-entrance",
+      "title": "Give a Yollo Video Character a Memorable Entrance",
+      "readerQuestion": "How can I introduce a fictional character in a short video without rushing straight to a close view of the face?",
+      "releaseAt": "2027-01-21T16:03:51.899Z",
+      "notBefore": "2027-01-21T16:03:51.899Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-20",
+      "reviewedSha256": "52f55c69871cd7ac4f972d12446180de28d44e40443e5d8e1b2be933242805ac",
+      "wordCount": 1040,
+      "editorialIntent": "Storyboard a late arrival at a rehearsal. Choose what enters the frame first, when the audience sees the face and how long to hold the reaction.",
+      "sources": [
+        [
+          "FFmpeg Filters Documentation",
+          "https://ffmpeg.org/ffmpeg-filters.html"
+        ],
+        [
+          "Understanding Success Criterion 1.3.2: Meaningful Sequence | WAI | W3C",
+          "https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
